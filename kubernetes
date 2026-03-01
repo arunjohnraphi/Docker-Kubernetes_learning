@@ -1,0 +1,96 @@
+1. What are kubernetes objects?
+
+2. What is kubernets definition file?
+
+3. What are the top 4 must have fields of kubernetes definition file?
+
+<!---->
+
+    apiVersion:
+    kind:
+    metadata:
+
+<!---->
+
+    Spec:
+
+4. What is apiVersion?
+
+Version of the kubernetes api we are using to create the object.
+
+5. apiVersion of Pod ?\
+   v1
+
+6. What is kind ?
+
+Type of object that we are trying to create
+
+7. What is metadata?\
+   Data about the object. Like name ,labels
+
+8. Write the definition file for create a pod ?
+
+<!---->
+
+    apiVersion: v1
+    kind: Pod
+    metadata:
+     name: myapp-pod
+     labels:
+       app: myapp
+       type: frontend
+    spec:
+     containers:
+       - name: nginx-container
+         image: nginx
+
+9. Command to create a kubernetes object ?
+
+<!---->
+
+    kubectl create -f <definition-file.yaml>
+
+10.  Command to list the pods in a kubernetes cluster ?
+
+<!---->
+
+    kubectl get pods
+
+11. How to get detailed information about the kubernets object ?
+
+<!---->
+
+    kubectl describe <object type >  <object name>
+    kubectl describe pod myapp-pod
+
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+
+
+apiVersion chart
+
+Pod  = v1
+
+Service = v1
+
+ReplicaSet = apps/v1
+
+Deploymnet = apps/v1
